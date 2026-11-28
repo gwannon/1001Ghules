@@ -15,6 +15,8 @@ $bots['ips'] = [
   "32.192.230.66", //Amazon
   "152.70.142.237", //Oracle Corporation
   "144.24.48.209", //Oracle Corporation
+  "198.145.140.106", //Comcast Cable
+  "84.252.113.52", //Datacamp
 
 
   //Alibaba -------------------------------------
