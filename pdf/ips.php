@@ -37,6 +37,7 @@ $bots['ips'] = [
   "160.202.91.75", //QuickPacket
   "45.43.211.31", //QuickPacket
   "161.120.184.129", //Tencent
+"3.129.63.42", //Amazon
   
 
 
