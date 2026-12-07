@@ -15,7 +15,7 @@ $bots['ips'] = [
   //Casa
   "85.87.84.220",
 
-"206.195.138.214", //Datacamp
+  "206.195.138.214", //Datacamp
   "216.246.13.253", //Datacamp
   "45.38.195.59", //Datacamp
   "5.181.166.82", //Datacamp
@@ -25,7 +25,7 @@ $bots['ips'] = [
   "85.209.77.42", //HostRoyale
   "152.70.153.99", //Oracle Corporation
   "43.172.194.246", //Tencent
-"213.136.65.119", //Contabo GmbH
+  "213.136.65.119", //Contabo GmbH
   "91.123.14.0", //Datacamp
   "207.174.9.49", //Datacamp
   "217.207.219.148", //EGIHosting
@@ -33,11 +33,15 @@ $bots['ips'] = [
   "104.222.169.151", //M247 Europe
   "160.202.90.190", //QuickPacket
 
-"147.224.253.74", //Oracle Corporation
+  "147.224.253.74", //Oracle Corporation
+  "40.160.63.128", //OVH SAS
+  "40.160.63.129", //OVH SAS
+  "40.160.66.18", //OVH SAS
+  "43.172.194.54", //Tencent
   "160.202.91.75", //QuickPacket
   "45.43.211.31", //QuickPacket
   "161.120.184.129", //Tencent
-"3.129.63.42", //Amazon
+  "3.129.63.42", //Amazon
   
 
 
