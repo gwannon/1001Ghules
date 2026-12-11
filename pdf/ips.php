@@ -17,6 +17,8 @@ $bots['ips'] = [
 
   "24.199.121.172", //DigitalOcean
   "176.74.199.16", //Internet Vikings
+  "160.202.91.91", //QuickPacket
+
 
 
   //Alibaba -------------------------------------
