@@ -18,7 +18,13 @@ $bots['ips'] = [
 
 
   
-  
+  "35.208.77.240", //Google Cloud
+  "35.209.112.99", //Google Cloud
+  "35.208.59.168", //Google Cloud
+  "35.209.154.43", //Google Cloud
+  "34.0.34.235", //Google Cloud
+  "34.0.61.43", //Google Cloud
+  "34.0.33.167", //Google Cloud
   
   
   
