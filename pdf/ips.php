@@ -25,7 +25,14 @@ $bots['ips'] = [
   "34.0.34.235", //Google Cloud
   "34.0.61.43", //Google Cloud
   "34.0.33.167", //Google Cloud
-  
+  "180.153.197.28", //China Telecom
+  "180.153.197.223", //China Telecom
+  "206.195.138.204", //Datacamp
+  "192.161.191.152", //HostPapa
+  "66.212.25.36", //HostPapa
+  "149.232.137.70", //Huawei
+  "46.250.169.41", //Huawei
+  "49.232.250.182", //Tencent
   
   
   
