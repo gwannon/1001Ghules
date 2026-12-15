@@ -17,7 +17,13 @@ $bots['ips'] = [
 
 
 
-  
+  "24.62.186.105", //Comcast Cable
+  "104.154.246.94", //Google LLC
+  "35.206.92.131", //Google Cloud
+  "35.208.237.28", //Google Cloud
+  "35.208.80.235", //Google Cloud
+  "35.209.101.107", //Google Cloud
+  "94.176.57.141", //HostRoyale
   "35.208.77.240", //Google Cloud
   "35.209.112.99", //Google Cloud
   "35.208.59.168", //Google Cloud
