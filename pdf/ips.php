@@ -193,7 +193,7 @@ $bots['ips'] = [
 
 ];
 
-$copias = [];
+/*$copias = [];
 
 foreach ($bots['ips'] as $ip) {
   $temp = explode('.', $ip);
@@ -213,4 +213,4 @@ foreach ($copias as $label => $count) {
   }
 }
 
-print_r(array_diff_assoc($bots['ips'], array_unique($bots['ips'])));
+print_r(array_diff_assoc($bots['ips'], array_unique($bots['ips'])));*/
