@@ -241,7 +241,7 @@ foreach ($bots['ips'] as $ip) {
 ksort($copias);
 
 foreach ($copias as $label => $count) {
-  if($count >= 3) {
+  if($count >= 4) {
     echo '"'.$label . '.([0-9]*).([0-9]*)", ' . $count . "\n";
   }
 }
